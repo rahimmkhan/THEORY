@@ -1,0 +1,195 @@
+Q NO 1; 
+Difference Between HTTP and HTTPS (Best, Clear Explanation)
+
+HTTP and HTTPS are both protocols used to transfer data between your browser and a website. The main difference is security.
+
+ HTTP — HyperText Transfer Protocol
+
+Used to load web pages and transfer data.
+
+Data is sent in plain text.
+
+Not secure — anyone intercepting the connection can read the data.
+
+Does not use encryption.
+
+URL starts with: http://
+
+Default port: 80
+
+Suitable only for non-sensitive information.
+
+Example: Basic informational websites without login or payment.
+
+ HTTPS — HyperText Transfer Protocol Secure
+
+Secure version of HTTP.
+
+Data is encrypted before being sent.
+
+Uses SSL/TLS certificates for security.
+
+Protects sensitive information like passwords, card details, and personal data.
+
+URL starts with: https://
+
+Default port: 443
+
+Required for modern websites and recommended by search engines.
+
+Example: Banking sites, shopping sites, login pages, email services.
+
+:Key Differences Table
+Feature	HTTP	HTTPS
+Security	Not secure	Highly secure
+Encryption	No encryption	Encrypted data
+Data Safety	Can be intercepted	Protected from interception
+URL Prefix	http://	https://
+Port	80	443
+Certificate	Not required	SSL/TLS certificate required
+Use Case	Simple sites	Login, payment, secure sites
+
+Q NO 2;
+Web Architecture and DNS — Best Definitions (Clear & Exam-Ready)
+
+Web Architecture — Definition
+
+Web architecture is the overall structure and design of how web applications and websites are built, organized, and how their components communicate over the internet. It defines how the client (browser), server, database, and network protocols work together to deliver web content to users.
+
+Key Points:
+
+Based on the client–server model.
+
+A user sends a request through a browser.
+
+The web server processes the request.
+
+The server sends back a response (web page/data).
+
+Often includes layers such as:
+
+Presentation layer (UI/browser)
+
+Application layer (server logic)
+
+Data layer (database)
+
+In one line:
+ Web architecture is the framework that explains how web components interact to provide web services.
+
+DNS — Definition
+
+DNS (Domain Name System) is a system that translates human-readable domain names (like google.com) into IP addresses (like 142.250.xxx.xxx) that computers use to identify each other on the network.
+
+Key Points:
+
+Acts like the phonebook of the internet.
+
+Converts website names into IP addresses.
+
+Makes browsing easier — users don’t need to remember numbers.
+
+Works automatically in the background when you open a website.
+
+Q NO 3;
+Difference Between ARIA and WAI-ARIA — Best, Clear Answer
+
+Many students get confused here because these terms are closely related. The correct understanding is that WAI-ARIA is the official standard, and ARIA is the short name used for it.
+
+ ARIA — Accessible Rich Internet Applications
+
+ARIA is a set of attributes added to HTML to improve accessibility.
+
+Helps screen readers and assistive technologies understand dynamic web content.
+
+Used in modern web apps with custom controls (menus, sliders, tabs, dialogs).
+
+Common attributes: aria-label, aria-hidden, aria-expanded.
+
+In simple words:
+ARIA is the accessibility attribute system used in web development.
+
+WAI-ARIA — Web Accessibility Initiative ARIA
+
+WAI-ARIA is the official specification created by W3C’s Web Accessibility Initiative (WAI).
+
+It defines the rules, roles, and properties for ARIA.
+
+It is the formal standard and documentation behind ARIA.
+
+In simple words:
+ WAI-ARIA is the official standard that defines how ARIA works.
+
+Key Difference
+Aspect	ARIA	WAI-ARIA
+Meaning	Short/common name	Official standard name
+Role	Accessibility attributes	Full specification framework
+Defined By	—	W3C Web Accessibility Initiative
+Usage	Used in code	Used in standards & documentation
+
+Q NO 4;
+
+Arithmetic Operators and Concatenation in the Browser (JavaScript)
+
+Web browsers use JavaScript to perform calculations and combine values. Arithmetic operators are used for mathematical operations, while concatenation is used to join values (usually strings).
+
+ Arithmetic Operators in JavaScript (Browser)
+
+Arithmetic operators perform numeric calculations on values.
+
+ Main Arithmetic Operators
+Operator	Meaning	Example	Result
++	Addition	5 + 3	8
+-	Subtraction	9 - 4	5
+*	Multiplication	6 * 2	12
+/	Division	10 / 2	5
+%	Modulus (remainder)	10 % 3	1
+*	Power	2 * 3	8
+++	Increment	x++	x + 1
+--	Decrement	x--	x − 1
+Example in Browser JavaScript:
+let a = 10;
+let b = 3;
+
+console.log(a + b); // 13
+console.log(a * b); // 30
+console.log(a % b); // 1
+
+
+The browser’s JavaScript engine calculates and shows the result in the console or webpage.
+
+ Concatenation in JavaScript
+
+Concatenation means joining values together — usually strings.
+
+ String Concatenation Using +
+let first = "Hello";
+let second = "World";
+
+console.log(first + " " + second);
+// Output: Hello World
+
+ Important Browser Behavior (Type Conversion)
+
+In JavaScript, the + operator does two jobs:
+
+Adds numbers
+
+Concatenates strings
+
+If any one value is a string, JavaScript converts others to string and concatenates.
+
+Example:
+console.log(5 + 5);      // 10  (number addition)
+console.log("5" + 5);    // "55" (string concatenation)
+console.log(10 + "20");  // "1020"
+
+
+Browser automatically performs type coercion (automatic conversion).
+
+ Template Literal Concatenation (Modern Method)
+let name = "Rehan";
+let age = 16;
+
+console.log(My name is ${name} and I am ${age});
+// Clean and readable
